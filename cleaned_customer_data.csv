@@ -1,0 +1,26 @@
+customer_id,name,age,gender,email,phone,city,state,signup_date,plan_type,monthly_spend,transactions,satisfaction_score,referral_source,last_login
+1001,John Smith,34.0,Male,john.smith@email.com,555-0101,New York,NY,2023-01-15,Premium,89.99,12,4.5,Google,2024-02-10
+1002,Jane Doe,28.0,Female,jane.doe@email.com,555-0102,Los Angeles,CA,2023-03-22,Basic,29.99,5,3.8,Facebook,2024-01-28
+1003,Bob Johnson,45.0,Male,bob.j@email.com,555-0103,New York,NEW YORK,,Premium,120.5,18,4.2,Google,2024-02-12
+1004,Alice Williams,,Female,alice.w@email.com,555-0104,Chicago,IL,2023-06-10,Standard,59.99,8,,Referral,2024-02-01
+1005,Charlie Brown,29.0,Male,charlie.b@email.com,555-0105,Houston,TX,2023-07-01,Basic,29.99,3,4.0,Twitter,
+1006,Jane Doe,28.0,Female,jane.doe@email.com,555-0102,Los Angeles,CA,2023-03-22,Basic,29.99,5,3.8,Facebook,2024-01-28
+1007,Diana Prince,31.0,Female,diana.p@email.com,555-0107,San Francisco,CA,,Standard,59.99,10,4.7,Google,2024-02-14
+1008,Edward Norton,,Male,edward.n@email.com,555-0108,Seattle,WA,2023-09-01,Premium,89.99,15,4.1,Referral,2024-02-13
+1009,Fiona Apple,27.0,Female,fiona.a@email.com,,Austin,TX,2023-10-12,Basic,,7,3.5,Instagram,2024-01-30
+1010,George Lucas,38.0,Male,george.l@email.com,555-0110,Portland,OR,2023-11-05,Standard,59.99,9,4.3,Google,2024-02-08
+1011,Hannah Montana,,Female,hannah.m@email.com,555-0111,Miami,FL,2023-12-01,Premium,89.99,20,,Facebook,2024-02-15
+1012,Ivan Drago,42.0,Male,ivan.d@email.com,555-0112,Denver,CO,2024-01-10,Standard,59.99,6,4.0,Twitter,2024-02-11
+1013,Julia Roberts,33.0,Female,,555-0113,Nashville,TN,,Premium,89.99,14,4.6,Referral,2024-02-16
+1014,Kevin Hart,36.0,Male,kevin.h@email.com,555-0114,Atlanta,GA,2024-01-20,Basic,29.99,2,3.2,Google,2024-02-09
+1015,Lisa Simpson,22.0,Female,lisa.s@email.com,555-0115,Boston,MA,2024-02-01,Standard,,11,,Facebook,2024-02-17
+1016,Mike Tyson,48.0,Male,mike.t@email.com,555-0116,Las Vegas,NV,2024-02-05,Premium,89.99,25,4.4,,2024-02-18
+1017,Nancy Drew,,Female,nancy.d@email.com,555-0117,Philadelphia,PA,2024-02-10,Standard,59.99,0,3.9,Google,2024-02-19
+1018,Oscar Wilde,55.0,,oscar.w@email.com,555-0118,San Diego,CA,2023-05-20,,79.99,13,4.1,Referral,2024-02-07
+1019,Paula Abdul,39.0,Female,paula.a@email.com,555-0119,Phoenix,AZ,2023-04-18,Basic,29.99,4,,Twitter,2024-02-06
+1020,Quentin T,41.0,Male,quentin.t@email.com,555-0120,Detroit,MI,2023-08-30,,49.99,8,3.7,Instagram,2024-02-04
+1021,,35.0,Male,unknown@email.com,555-0121,Orlando,FL,2023-09-15,Standard,59.99,7,4.0,Google,2024-02-03
+1022,Rachel Green,30.0,Female,rachel.g@email.com,555-0122,New York,NY,2023-10-25,Premium,89.99,16,4.8,Referral,2024-02-14
+1023,Sam Wilson,,Male,sam.w@email.com,555-0123,Washington,DC,2023-11-11,Basic,29.99,1,3.0,Facebook,2024-02-12
+1024,Tina Turner,47.0,Female,tina.t@email.com,555-0124,Memphis,TN,2023-06-30,Standard,,10,4.2,Google,2024-02-10
+1025,Uma Thurman,37.0,Female,uma.t@email.com,555-0125,Chicago,IL,2024-01-05,Premium,89.99,19,4.9,Twitter,2024-02-18
